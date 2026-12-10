@@ -4,7 +4,9 @@
 // of adulthood, to $MAKEFUN_OUTPUT_DIR/entry.txt (the file the sealed
 // gate reads). The review: adulthood is a subscription nobody signed
 // up for, billed monthly in rent, back pain, and meetings that could
-// have been an email.
+// have been an email. Three bills, one joke: the money, the body, and
+// the calendar — every adult recognises all three at once, which is
+// what makes the line land instead of just describing.
 //
 // Deterministic by design: no clock, no randomness, no network, no
 // input files. Two runs produce byte-identical output.
